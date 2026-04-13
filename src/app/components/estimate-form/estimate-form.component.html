@@ -1,0 +1,57 @@
+<form class="estimate-form" [formGroup]="estimateForm" (ngSubmit)="onSubmit()">
+  <section class="estimate-form__card">
+    <h2 class="estimate-form__title">Contact details</h2>
+    <p class="estimate-form__description">
+      Please fill your information so we can get in touch with you.
+    </p>
+
+    <div class="estimate-form__fields">
+      <app-custom-input
+        inputId="name"
+        label="Name"
+        placeholder="Your Name"
+        type="text"
+        autocomplete="name"
+        [control]="estimateForm.controls.name"
+        (valueChange)="onFieldChange('name', $event)"
+      ></app-custom-input>
+
+      <app-custom-input
+        inputId="phone"
+        label="Phone Number"
+        placeholder="(123) 456 - 7890"
+        type="tel"
+        autocomplete="tel"
+        [control]="estimateForm.controls.phone"
+        (valueChange)="onFieldChange('phone', $event)"
+      ></app-custom-input>
+
+      <app-custom-input
+        inputId="email"
+        label="Email"
+        placeholder="Your Mail ID"
+        type="email"
+        autocomplete="email"
+        [control]="estimateForm.controls.email"
+        (valueChange)="onFieldChange('email', $event)"
+      ></app-custom-input>
+
+      <app-custom-input
+        inputId="date"
+        label="Date"
+        placeholder="dd - mm - yyyy"
+        type="date"
+        [control]="estimateForm.controls.date"
+        (valueChange)="onFieldChange('date', $event)"
+      ></app-custom-input>
+    </div>
+  </section>
+
+  <div class="estimate-form__actions">
+    <app-custom-button
+      text="Submit"
+      buttonType="submit"
+      (buttonClick)="onSubmitButtonClick()"
+    ></app-custom-button>
+  </div>
+</form>

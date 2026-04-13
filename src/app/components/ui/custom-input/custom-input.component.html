@@ -1,0 +1,24 @@
+<div class="custom-input">
+  <label class="custom-input__label" [for]="inputId">{{ label }}</label>
+
+  <div class="custom-input__field">
+    <input
+      class="custom-input__native"
+      [class.custom-input__native--date-empty]="type === 'date' && !control.value"
+      [id]="inputId"
+      [type]="type"
+      [placeholder]="placeholder"
+      [autocomplete]="autocomplete"
+      [formControl]="control"
+      (input)="onInput($event)"
+    />
+
+    @if (type === 'date' && !control.value) {
+      <span class="custom-input__date-placeholder">{{ placeholder }}</span>
+    }
+
+    @if (type === 'date') {
+      <span class="custom-input__date-icon" aria-hidden="true"></span>
+    }
+  </div>
+</div>

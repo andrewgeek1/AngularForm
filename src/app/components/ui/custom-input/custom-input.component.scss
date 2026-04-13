@@ -1,0 +1,117 @@
+.custom-input {
+  display: block;
+}
+
+.custom-input__label {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: #22235b;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.custom-input__field {
+  position: relative;
+  width: 100%;
+}
+
+.custom-input__native {
+  width: 100%;
+  height: 48px;
+  padding: 0 18px;
+  border: 1px solid #ece9f7;
+  border-radius: 999px;
+  outline: none;
+  background: linear-gradient(180deg, #ffffff 0%, #fefcff 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    0 2px 8px rgba(126, 138, 172, 0.12);
+  color: #33386d;
+  font-size: 13px;
+  font-family: inherit;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.custom-input__native::placeholder {
+  color: #a3a8c0;
+}
+
+.custom-input__native:focus {
+  border-color: #c96ff6;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    0 0 0 3px rgba(230, 132, 255, 0.18);
+}
+
+.custom-input__native.ng-invalid.ng-touched {
+  border-color: #f08ccf;
+}
+
+.custom-input__native[type='date'] {
+  position: relative;
+  padding-right: 48px;
+}
+
+.custom-input__native[type='date']::-webkit-calendar-picker-indicator {
+  position: absolute;
+  inset: 0;
+  width: auto;
+  height: auto;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.custom-input__native--date-empty {
+  color: transparent;
+}
+
+.custom-input__native--date-empty::-webkit-datetime-edit {
+  color: transparent;
+}
+
+.custom-input__date-placeholder {
+  position: absolute;
+  top: 50%;
+  left: 18px;
+  transform: translateY(-50%);
+  color: #a3a8c0;
+  font-size: 13px;
+  pointer-events: none;
+}
+
+.custom-input__date-icon {
+  position: absolute;
+  top: 50%;
+  right: 16px;
+  width: 16px;
+  height: 16px;
+  transform: translateY(-50%);
+  pointer-events: none;
+  border: 1.8px solid #cb47ff;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.custom-input__date-icon::before,
+.custom-input__date-icon::after {
+  content: '';
+  position: absolute;
+  left: 2px;
+  right: 2px;
+}
+
+.custom-input__date-icon::before {
+  top: 4px;
+  height: 1.8px;
+  background: #cb47ff;
+}
+
+.custom-input__date-icon::after {
+  top: -3px;
+  height: 4px;
+  border-top: 1.8px solid #cb47ff;
+  border-left: 1.8px solid transparent;
+  border-right: 1.8px solid transparent;
+}

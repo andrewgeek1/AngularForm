@@ -1,0 +1,29 @@
+.custom-button {
+  min-width: 92px;
+  min-height: 41px;
+  padding: 0 22px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(90deg, #cc47ff 0%, #dc6cff 52%, #a946ff 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.55),
+    0 10px 22px rgba(210, 85, 255, 0.32);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 800;
+  font-family: inherit;
+  line-height: 1;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.custom-button:hover {
+  transform: translateY(-1px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.55),
+    0 12px 24px rgba(210, 85, 255, 0.36);
+}
+
+.custom-button:active {
+  transform: translateY(0);
+}
